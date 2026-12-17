@@ -1,0 +1,12 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+#pragma once
+
+#include "CoreMinimal.h"
+
+/** Main log category used across the project */
+// Log 日志
+// Category 类别
+// Macro: 宏
+DECLARE_LOG_CATEGORY_EXTERN(LogAshFarm, Log, All);
+DECLARE_LOG_CATEGORY_EXTERN(A_LogAshFarm, Log, All);

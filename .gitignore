@@ -1,0 +1,21 @@
+# d:\hs.ue\AshFarm\.gitignore
+
+# ---- 资源与生成文件（不上传）----
+/Content
+/Binaries
+/DerivedDataCache
+/Intermediate
+/Saved
+/Build
+
+# ---- IDE / 构建配置 ----
+/.vs
+/.vscode
+/.idea
+*.sln
+*.slnx
+compile_commands.json
+
+# ---- 系统文件 ----
+.DS_Store
+Thumbs.db
